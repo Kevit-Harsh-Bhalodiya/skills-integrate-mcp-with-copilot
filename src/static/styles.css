@@ -164,8 +164,24 @@ button:hover {
   background-color: #3949ab;
 }
 
+button.secondary {
+  background-color: #616161;
+  margin-left: 8px;
+}
+
+button.secondary:hover {
+  background-color: #4e4e4e;
+}
+
 .message {
   margin-top: 20px;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+.auth-status {
+  margin-top: 12px;
+  margin-bottom: 16px;
   padding: 10px;
   border-radius: 4px;
 }

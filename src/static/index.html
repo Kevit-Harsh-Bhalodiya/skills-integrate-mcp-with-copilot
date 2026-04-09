@@ -23,6 +23,19 @@
 
       <section id="signup-container">
         <h3>Sign Up for an Activity</h3>
+        <form id="login-form">
+          <div class="form-group">
+            <label for="login-email">Student Email:</label>
+            <input type="email" id="login-email" required placeholder="your-email@mergington.edu" />
+          </div>
+          <div class="form-group">
+            <label for="login-password">Password:</label>
+            <input type="password" id="login-password" required placeholder="Enter your password" />
+          </div>
+          <button type="submit">Log In</button>
+          <button type="button" id="logout-btn" class="secondary hidden">Log Out</button>
+        </form>
+        <p id="auth-status" class="info auth-status">Not logged in.</p>
         <form id="signup-form">
           <div class="form-group">
             <label for="email">Student Email:</label>
